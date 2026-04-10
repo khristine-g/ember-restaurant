@@ -30,7 +30,7 @@ export function Hero() {
             </Button>
           </Link>
           <Link href="/menu">
-            <Button size="lg" variant="outline" className="rounded-none border-primary-foreground/30 px-8 py-6 text-base text-primary-foreground hover:bg-primary-foreground/10 hover:text-primary-foreground">
+            <Button size="lg" variant="outline" className="rounded-none bg-primary-foreground/10 border-primary-foreground/30 px-8 py-6 text-base text-primary-foreground hover:bg-secondary-foreground/10 hover:text-primary-foreground">
               View Menu
             </Button>
           </Link>

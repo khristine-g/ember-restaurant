@@ -30,7 +30,7 @@ export function CTASection() {
           <div className="text-primary-foreground/70">
             <span className="text-sm">or call us at </span>
             <a href="tel:+15551234567" className="text-primary-foreground hover:underline">
-              (555) 123-4567
+              (+254) 729862854
             </a>
           </div>
         </div>
