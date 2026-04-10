@@ -5,25 +5,25 @@ import { ArrowRight } from "lucide-react"
 
 const dishes = [
   {
-    name: "Seared Wagyu Tenderloin",
-    description: "Truffle jus, pomme puree, seasonal vegetables",
-    price: "$68",
-    image: "/images/dish-1.jpg",
-    category: "Main",
+    name: "Nyama Choma",
+    description: "Charcoal-roasted goat, kachumbari, ugali",
+    price: "KSh 2,200",
+    image: "/images/menu/nyama-choma.jpg",
+    category: "Grill",
   },
   {
-    name: "Pan-Roasted Halibut",
-    description: "Saffron beurre blanc, heirloom tomatoes, capers",
-    price: "$52",
-    image: "/images/dish-2.jpg",
+    name: "Whole Fried Tilapia",
+    description: "Lake Victoria tilapia, sukuma wiki, ugali",
+    price: "KSh 1,800",
+    image: "/images/menu/tilapia.jpg",
     category: "Seafood",
   },
   {
-    name: "Wild Mushroom Risotto",
-    description: "Porcini, chanterelle, aged parmesan, herb oil",
-    price: "$34",
-    image: "/images/dish-3.jpg",
-    category: "Vegetarian",
+    name: "Coastal Pilau",
+    description: "Fragrant spiced rice, tender beef, fried onions",
+    price: "KSh 1,400",
+    image: "/images/menu/pilau.jpg",
+    category: "Kenyan",
   },
 ]
 

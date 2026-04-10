@@ -4,6 +4,7 @@ import { menuCategories } from "@/lib/menu-data"
 import { Badge } from "@/components/ui/badge"
 import Link from "next/link"
 import { Button } from "@/components/ui/button"
+import Image from "next/image"
 
 export const metadata = {
   title: "Menu | The Ember Room",
@@ -31,7 +32,7 @@ export default function MenuPage() {
 
       {/* Menu Sections */}
       <section className="py-16">
-        <div className="mx-auto max-w-4xl px-6 lg:px-8">
+        <div className="mx-auto max-w-6xl px-6 lg:px-8">
           {/* Navigation */}
           <nav className="mb-12 flex flex-wrap justify-center gap-4">
             {menuCategories.map((category) => (
@@ -58,28 +59,43 @@ export default function MenuPage() {
                   )}
                 </div>
 
-                <div className="space-y-6">
+                <div className="grid grid-cols-1 gap-6 sm:grid-cols-2">
                   {category.items.map((item) => (
                     <div
                       key={item.name}
-                      className="flex items-start justify-between gap-4 border-b border-border pb-6 last:border-0"
+                      className="group flex gap-4 border border-border p-4 transition-shadow hover:shadow-md"
                     >
-                      <div className="flex-1">
-                        <div className="flex items-center gap-2 flex-wrap">
-                          <h3 className="font-serif text-lg font-medium">{item.name}</h3>
-                          {item.dietary?.map((diet) => (
-                            <Badge key={diet} variant="outline" className="text-xs uppercase">
-                              {diet === "vegetarian" ? "V" : diet === "gluten-free" ? "GF" : diet}
-                            </Badge>
-                          ))}
-                        </div>
-                        <p className="mt-1 text-sm text-muted-foreground leading-relaxed">
-                          {item.description}
-                        </p>
+                      <div className="relative h-24 w-24 shrink-0 overflow-hidden bg-muted">
+                        <Image
+                          src={item.image}
+                          alt={item.name}
+                          fill
+                          className="object-cover transition-transform duration-300 group-hover:scale-105"
+                          sizes="96px"
+                        />
                       </div>
-                      <span className="text-lg font-medium text-accent whitespace-nowrap">
-                        {item.price}
-                      </span>
+                      <div className="flex flex-1 flex-col justify-between gap-2">
+                        <div>
+                          <div className="flex items-start justify-between gap-2">
+                            <h3 className="font-serif text-base font-medium leading-tight">{item.name}</h3>
+                            <span className="shrink-0 text-base font-semibold text-accent">
+                              {item.price}
+                            </span>
+                          </div>
+                          <p className="mt-1 text-xs text-muted-foreground leading-relaxed">
+                            {item.description}
+                          </p>
+                        </div>
+                        {item.dietary && item.dietary.length > 0 && (
+                          <div className="flex gap-1 flex-wrap">
+                            {item.dietary.map((diet) => (
+                              <Badge key={diet} variant="outline" className="text-xs uppercase">
+                                {diet === "vegetarian" ? "V" : diet === "gluten-free" ? "GF" : diet}
+                              </Badge>
+                            ))}
+                          </div>
+                        )}
+                      </div>
                     </div>
                   ))}
                 </div>

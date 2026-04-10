@@ -68,9 +68,9 @@ export default function ContactPage() {
                   <div>
                     <h3 className="font-medium">Address</h3>
                     <p className="mt-1 text-sm text-muted-foreground">
-                      123 Culinary Street<br />
-                      Gourmet District<br />
-                      New York, NY 10001
+                      Mama Ngina Street<br />
+                      Nairobi CBD<br />
+                      Nairobi, Kenya 00100
                     </p>
                   </div>
                 </div>
@@ -82,8 +82,8 @@ export default function ContactPage() {
                   <div>
                     <h3 className="font-medium">Phone</h3>
                     <p className="mt-1 text-sm text-muted-foreground">
-                      <a href="tel:+15551234567" className="hover:text-foreground transition-colors">
-                        (555) 123-4567
+                      <a href="tel:+254712345678" className="hover:text-foreground transition-colors">
+                        +254 712 345 678
                       </a>
                     </p>
                   </div>
@@ -214,11 +214,17 @@ export default function ContactPage() {
       </section>
 
       {/* Map Section */}
-      <section className="h-[400px] bg-muted flex items-center justify-center">
-        <div className="text-center">
-          <p className="text-muted-foreground">Interactive map would be displayed here</p>
-          <p className="text-sm text-muted-foreground mt-2">123 Culinary Street, Gourmet District, New York</p>
-        </div>
+      <section className="h-[450px] w-full">
+        <iframe
+          title="The Ember Room location on map"
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3988.8177!2d36.8195!3d-1.2833!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x182f10d664e6e6b7%3A0x7d1e0b39e9c1a9a0!2sMama%20Ngina%20Street%2C%20Nairobi!5e0!3m2!1sen!2ske!4v1700000000000!5m2!1sen!2ske"
+          width="100%"
+          height="100%"
+          style={{ border: 0 }}
+          allowFullScreen
+          loading="lazy"
+          referrerPolicy="no-referrer-when-downgrade"
+        />
       </section>
 
       <Footer />
